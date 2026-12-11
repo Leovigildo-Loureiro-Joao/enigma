@@ -526,6 +526,11 @@
   color: #d7bd80;
 }
 
+.mobile-tabs,
+.mobile-actions {
+  display: none;
+}
+
 @keyframes rise-in {
   from {
     opacity: 0;
@@ -566,6 +571,10 @@
 }
 
 @media (max-width: 620px) {
+  .app-shell {
+    min-height: 100svh;
+  }
+
   .site-header {
     min-height: 65px;
     gap: 10px;
@@ -607,6 +616,184 @@
   .main-content {
     width: calc(100% - 36px);
     padding: 37px 0 42px;
+  }
+
+  .mobile-tabs {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    margin: -20px 0 22px;
+    padding: 5px;
+    background: #e9e6d9;
+    border: 1px solid #dedaca;
+    border-radius: 14px;
+  }
+
+  .mobile-tabs button {
+    min-height: 42px;
+    color: #68746a;
+    font-size: 13px;
+    font-weight: 700;
+    background: transparent;
+    border: 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: color 180ms ease, background 180ms ease, box-shadow 180ms ease;
+  }
+
+  .mobile-tabs button span {
+    margin-right: 6px;
+    color: #a17b43;
+    font-size: 17px;
+    vertical-align: -1px;
+  }
+
+  .mobile-tabs button.active {
+    color: #193b2e;
+    background: #fffdf8;
+    box-shadow: 0 2px 8px rgba(34, 52, 39, 0.09);
+  }
+
+  .mobile-actions {
+    position: fixed;
+    z-index: 5;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 10px;
+    padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+    background: rgba(247, 243, 233, 0.94);
+    border-top: 1px solid #e4ddce;
+    backdrop-filter: blur(14px);
+  }
+
+  .mobile-actions button {
+    min-height: 50px;
+    padding: 0 12px;
+    border-radius: 12px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 180ms ease, background 180ms ease;
+  }
+
+  .mobile-actions button:active {
+    transform: scale(0.97);
+  }
+
+  .mobile-secondary {
+    color: #244734;
+    background: #fffdf8;
+    border: 1px solid #d8d0bf;
+  }
+
+  .mobile-primary {
+    color: #fffaf0;
+    background: #a33e47;
+    border: 1px solid #a33e47;
+  }
+
+  .mobile-primary span {
+    margin-left: 5px;
+  }
+
+  .mobile-view-timer .main-content {
+    width: 100%;
+    min-height: calc(100svh - 65px);
+    display: flex;
+    flex-direction: column;
+    padding: 14px 20px calc(100px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-view-timer .mobile-tabs {
+    width: 100%;
+    margin: 0 0 8px;
+  }
+
+  .mobile-view-timer .intro,
+  .mobile-view-timer .install-message,
+  .mobile-view-timer .puzzle-panel,
+  .mobile-view-enigma .timer-panel {
+    display: none;
+  }
+
+  .mobile-view-timer .game-layout {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .mobile-view-timer .timer-panel {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0 26px;
+    animation: timer-arrive 600ms cubic-bezier(.2,.8,.2,1) both;
+  }
+
+  .mobile-view-timer .timer-kicker {
+    margin-bottom: 28px;
+    letter-spacing: 2.2px;
+  }
+
+  .mobile-view-timer .timer-ring {
+    width: min(72vw, 310px);
+    filter: drop-shadow(0 18px 28px rgba(25, 59, 46, 0.13));
+  }
+
+  .mobile-view-timer .timer-face {
+    width: calc(100% - 22px);
+    background: #f7f3e9;
+  }
+
+  .mobile-view-timer .timer-value {
+    font-size: clamp(52px, 15vw, 76px);
+    letter-spacing: -2px;
+  }
+
+  .mobile-view-timer .timer-caption {
+    margin-top: 5px;
+    font-size: 13px;
+  }
+
+  .mobile-view-timer .timer-note {
+    max-width: 270px;
+    margin-top: 26px;
+    color: #68746a;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .mobile-view-timer .seasonal-note {
+    width: auto;
+    margin-top: 25px;
+    padding-top: 0;
+    border: 0;
+    opacity: 0.75;
+  }
+
+  .mobile-view-enigma .main-content {
+    padding-bottom: calc(100px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-view-enigma .mobile-tabs {
+    margin-top: -20px;
+  }
+
+  .mobile-view-enigma .game-layout {
+    display: block;
+  }
+
+  .site-footer {
+    display: none;
   }
 
   .intro {
@@ -712,6 +899,11 @@
   .site-footer span:last-child {
     font-size: 10px;
   }
+}
+
+@keyframes timer-arrive {
+  from { opacity: 0; transform: scale(0.96) translateY(10px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
 }
 
 @media (prefers-reduced-motion: reduce) {

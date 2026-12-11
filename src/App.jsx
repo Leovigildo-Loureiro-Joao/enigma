@@ -19,6 +19,7 @@ function App() {
   const [letter, setLetter] = useState('')
   const [installPrompt, setInstallPrompt] = useState(null)
   const [installMessage, setInstallMessage] = useState('')
+  const [mobileView, setMobileView] = useState('timer')
 
   useEffect(() => {
     function handleInstallPrompt(event) {
@@ -116,7 +117,7 @@ function App() {
   const remainingCount = enigmasData.enigmas.length - usedNumbers.length
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell mobile-view-${mobileView}`}>
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Enigmas de Natal, início">
           <span className="brand-mark" aria-hidden="true">✳</span>
@@ -132,6 +133,14 @@ function App() {
       </header>
 
       <main id="inicio" className="main-content">
+        <nav className="mobile-tabs" aria-label="Escolher ecrã">
+          <button type="button" className={mobileView === 'timer' ? 'active' : ''} onClick={() => setMobileView('timer')} aria-current={mobileView === 'timer' ? 'page' : undefined}>
+            <span aria-hidden="true">◷</span> Cronómetro
+          </button>
+          <button type="button" className={mobileView === 'enigma' ? 'active' : ''} onClick={() => setMobileView('enigma')} aria-current={mobileView === 'enigma' ? 'page' : undefined}>
+            <span aria-hidden="true">✧</span> Enigma
+          </button>
+        </nav>
         {installMessage && (
           <div className="install-message" role="status">
             <p>{installMessage}</p>
@@ -144,14 +153,16 @@ function App() {
             </button>
           </div>
         )}
-        <section className="intro" aria-labelledby="page-title">
-          <p className="eyebrow">PAINEL DO COORDENADOR · 400 ENIGMAS</p>
-          <h1 id="page-title">Conduz a noite<br /><em>com um bom enigma.</em></h1>
-          <p className="intro-copy">
-            Sorteia o desafio, acompanha os cinco minutos e revela a resposta
-            quando chegar a hora.
-          </p>
-        </section>
+        {!currentEnigma && (
+          <section className="intro" aria-labelledby="page-title">
+            <p className="eyebrow">PAINEL DO COORDENADOR · 400 ENIGMAS</p>
+            <h1 id="page-title">Conduz a noite<br /><em>com um bom enigma.</em></h1>
+            <p className="intro-copy">
+              Sorteia o desafio, acompanha os cinco minutos e revela a resposta
+              quando chegar a hora.
+            </p>
+          </section>
+        )}
 
         <section className="game-layout" aria-label="Painel de enigmas">
           <article className="puzzle-panel" aria-live="polite">
@@ -278,6 +289,15 @@ function App() {
           </aside>
         </section>
       </main>
+
+      <div className="mobile-actions">
+        <button type="button" className="mobile-secondary" onClick={() => setMobileView('enigma')}>
+          <span aria-hidden="true">✧</span> {currentEnigma ? 'Ver enigma' : 'Preparar enigma'}
+        </button>
+        <button type="button" className="mobile-primary" onClick={currentEnigma && phase === 'running' ? revealAnswer : currentEnigma && roundComplete ? drawEnigma : currentEnigma ? () => setMobileView('enigma') : drawEnigma}>
+          {currentEnigma && phase === 'running' ? 'Revelar resposta' : currentEnigma && roundComplete ? 'Próximo enigma' : currentEnigma ? 'Ver enigma' : 'Sortear enigma'} <span aria-hidden="true">→</span>
+        </button>
+      </div>
 
       <footer className="site-footer">
         <span>ENIGMAS DE NATAL</span>

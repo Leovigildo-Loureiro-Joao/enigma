@@ -17,6 +17,28 @@ function App() {
   const [remainingSeconds, setRemainingSeconds] = useState(ROUND_SECONDS)
   const [phase, setPhase] = useState('idle')
   const [letter, setLetter] = useState('')
+  const [installPrompt, setInstallPrompt] = useState(null)
+  const [installMessage, setInstallMessage] = useState('')
+
+  useEffect(() => {
+    function handleInstallPrompt(event) {
+      event.preventDefault()
+      setInstallPrompt(event)
+    }
+
+    function handleAppInstalled() {
+      setInstallPrompt(null)
+      setInstallMessage('Enigmas de Natal foi instalado neste dispositivo.')
+    }
+
+    window.addEventListener('beforeinstallprompt', handleInstallPrompt)
+    window.addEventListener('appinstalled', handleAppInstalled)
+
+    return () => {
+      window.removeEventListener('beforeinstallprompt', handleInstallPrompt)
+      window.removeEventListener('appinstalled', handleAppInstalled)
+    }
+  }, [])
 
   useEffect(() => {
     if (phase !== 'running') return undefined
@@ -72,6 +94,22 @@ function App() {
     if (phase === 'revealed' || phase === 'expired') setPhase('wrong')
   }
 
+  async function installApp() {
+    if (!installPrompt) {
+      setInstallMessage(
+        'Este navegador não abriu a instalação automática. No iPhone, use Partilhar > Adicionar ao ecrã principal; no Chrome ou Edge, abra o menu e escolha Instalar app.',
+      )
+      return
+    }
+
+    await installPrompt.prompt()
+    const { outcome } = await installPrompt.userChoice
+    setInstallPrompt(null)
+    setInstallMessage(
+      outcome === 'accepted' ? 'Pedido de instalação confirmado.' : '',
+    )
+  }
+
   const timerProgress = (remainingSeconds / ROUND_SECONDS) * 100
   const answerRevealed = ['revealed', 'expired', 'letter', 'wrong'].includes(phase)
   const roundComplete = phase === 'letter' || phase === 'wrong'
@@ -88,9 +126,24 @@ function App() {
           <span className="header-spark" aria-hidden="true">✦</span>
           <span>Painel do coordenador</span>
         </div>
+        <button className="install-button" type="button" onClick={installApp}>
+          Instalar app <span aria-hidden="true">↓</span>
+        </button>
       </header>
 
       <main id="inicio" className="main-content">
+        {installMessage && (
+          <div className="install-message" role="status">
+            <p>{installMessage}</p>
+            <button
+              type="button"
+              aria-label="Fechar mensagem de instalação"
+              onClick={() => setInstallMessage('')}
+            >
+              ×
+            </button>
+          </div>
+        )}
         <section className="intro" aria-labelledby="page-title">
           <p className="eyebrow">PAINEL DO COORDENADOR · 400 ENIGMAS</p>
           <h1 id="page-title">Conduz a noite<br /><em>com um bom enigma.</em></h1>

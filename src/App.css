@@ -13,7 +13,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 18px;
   color: #f8f2e7;
   background: #193b2e;
   border-bottom: 3px solid #bc9a58;
@@ -52,6 +52,68 @@
 .header-spark {
   color: #d7bd80;
   font-size: 17px;
+}
+
+.install-button {
+  min-height: 37px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 13px;
+  color: #fff8e9;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: #a33e47;
+  border: 1px solid #d5b078;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.install-button:hover {
+  background: #85323a;
+}
+
+.install-button:focus-visible,
+.install-message button:focus-visible {
+  outline: 2px solid #d7bd80;
+  outline-offset: 3px;
+}
+
+.install-button span {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.install-message {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 13px 15px;
+  color: #214434;
+  font-size: 13px;
+  line-height: 1.5;
+  background: #e8eee3;
+  border-left: 3px solid #b49355;
+}
+
+.install-message p {
+  margin: 0;
+}
+
+.install-message button {
+  flex: 0 0 auto;
+  padding: 0 3px;
+  color: #214434;
+  font-size: 20px;
+  line-height: 1;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
 }
 
 .main-content {
@@ -506,7 +568,8 @@
 @media (max-width: 620px) {
   .site-header {
     min-height: 65px;
-    padding-inline: 21px;
+    gap: 10px;
+    padding-inline: 16px;
   }
 
   .brand {
@@ -528,6 +591,17 @@
     max-width: 110px;
     line-height: 1.3;
     text-align: right;
+  }
+
+  .header-note {
+    display: none;
+  }
+
+  .install-button {
+    min-height: 34px;
+    gap: 6px;
+    padding-inline: 9px;
+    font-size: 11px;
   }
 
   .main-content {

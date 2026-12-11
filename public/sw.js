@@ -2,7 +2,7 @@ const CACHE_NAME = 'enigma-shell-v2'
 const APP_SHELL = [
   '/',
   '/manifest.webmanifest',
-  '/favicon.svg',
+  '/Enigmas%20de%20Natal_%20Detetive%20Nevado.svg',
   '/pwa-192.svg',
   '/pwa-512.svg',
   ...JSON.parse('/*__PRECACHE_ASSETS__*/'),

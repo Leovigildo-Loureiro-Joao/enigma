@@ -642,13 +642,13 @@
     },
     {
       "numero": 65,
-      "enigma": "Qual é o menor número inteiro positivo que, quando multiplicado por 9, produz um resultado com os mesmos algarismos escritos na ordem inversa?",
+      "enigma": "Um n?mero de dois algarismos tem algarismos cuja soma ? 9. Ao inverter os algarismos, o n?mero aumenta 27. Qual ? o n?mero?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "O algarismo das unidades ? maior do que o das dezenas.",
+        "A diferen?a entre os algarismos ? 3. Usa a soma para encontrar cada um.",
+        "Confirma a resposta invertendo os algarismos e comparando os dois n?meros."
       ],
-      "resposta": "1089. 1089 × 9 = 9801."
+      "resposta": "36. A soma ? 3 + 6 = 9, e 63 ? 36 = 27."
     },
     {
       "numero": 66,
@@ -842,13 +842,13 @@
     },
     {
       "numero": 85,
-      "enigma": "Três pessoas são suspeitas de roubar um objeto. Apenas uma é culpada. Elas dizem: - António: «Foi o Bruno.» - Bruno: «Foi o Carlos.» - Carlos: «O Bruno está a mentir.» Sabendo que apenas uma das três afirmações é verdadeira, quem roubou o objeto?",
+      "enigma": "Tr?s caixas, A, B e C, t?m uma chave escondida numa delas. Na caixa A est? escrito ?A chave n?o est? aqui?; na B, ?A chave est? na caixa A?; na C, ?A chave n?o est? na caixa C?. Sabendo que apenas uma destas frases ? verdadeira, em que caixa est? a chave?",
       "pistas": [
-        "Não decidas com base na primeira declaração que parece convincente.",
-        "Testa cada possível responsável e marca cada afirmação como verdadeira ou falsa.",
-        "A solução tem de respeitar simultaneamente o número exato de afirmações verdadeiras indicado."
+        "Considera cada caixa como uma hip?tese e avalia as tr?s frases em cada caso.",
+        "Conta as frases verdadeiras; n?o assumes que a frase da caixa onde est? a chave seja especial.",
+        "Elimina qualquer hip?tese que produza zero ou mais de uma frase verdadeira."
       ],
-      "resposta": "[A REVER] O enunciado tem duas soluções: António ou Carlos (em ambos os casos exatamente uma afirmação é verdadeira). Reformular."
+      "resposta": "Na caixa C. Se a chave estiver em A ou B, h? duas afirma??es verdadeiras. Se estiver em C, s? a frase da caixa C ? verdadeira."
     },
     {
       "numero": 86,
@@ -1082,13 +1082,13 @@
     },
     {
       "numero": 109,
-      "enigma": "Que palavra portuguesa fica mais curta quando lhe acrescentas duas letras?",
+      "enigma": "Tr?s cestos t?m ma??s, laranjas ou uma mistura das duas frutas. Est?o etiquetados ?Ma??s?, ?Laranjas? e ?Mistura?, mas todas as etiquetas est?o erradas. Podes tirar uma ?nica fruta de um cesto, sem olhar para dentro. De que cesto deves tirar para descobrires o conte?do dos tr?s?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "A etiqueta ?Mistura? tamb?m est? errada.",
+        "O cesto escolhido n?o pode conter uma mistura.",
+        "Depois de identificares esse cesto, usa o facto de todas as etiquetas estarem erradas para determinar os restantes."
       ],
-      "resposta": "[A REVER] Sem solução linguística rigorosa (a resposta do rascunho, «curta», não é válida). Substituir."
+      "resposta": "Tira uma fruta do cesto etiquetado ?Mistura?. Como essa etiqueta est? errada, o cesto cont?m apenas um tipo de fruta; a fruta retirada revela qual. Os outros dois cestos ficam determinados pelas etiquetas tamb?m erradas."
     },
     {
       "numero": 110,
@@ -1152,23 +1152,23 @@
     },
     {
       "numero": 116,
-      "enigma": "Cinco corredores participaram numa corrida. Rui chegou antes de Paulo. Paulo chegou depois de Miguel. Miguel chegou depois de Carlos. Carlos chegou antes de Ana. Quem chegou em primeiro lugar?",
+      "enigma": "Cinco corredores chegaram em posi??es diferentes. Carlos chegou antes de Ana; Ana chegou antes de Rui; Rui chegou antes de Paulo; e Paulo chegou antes de Miguel. Quem chegou em primeiro lugar?",
       "pistas": [
-        "Lê o enunciado literalmente antes de procurar uma interpretação complicada.",
-        "Repara se alguma palavra está a ser entendida de uma forma mais restrita do que o habitual.",
-        "A chave pode estar numa característica do objeto ou numa expressão do próprio enunciado."
+        "Traduz ?chegou antes? como uma posi??o ? frente na classifica??o.",
+        "Liga as rela??es numa ?nica sequ?ncia.",
+        "O primeiro da sequ?ncia ? o vencedor."
       ],
-      "resposta": "[A REVER] O enunciado não determina um vencedor único: tanto Carlos como Rui podem ter chegado em primeiro. Reformular."
+      "resposta": "Carlos. As pistas formam a ordem Carlos, Ana, Rui, Paulo e Miguel."
     },
     {
       "numero": 117,
-      "enigma": "Um número tem três algarismos consecutivos. A soma dos algarismos é 15 e o algarismo das centenas é o dobro do algarismo das unidades. Qual é o número?",
+      "enigma": "Tr?s n?meros inteiros consecutivos somam 36. Quais s?o esses n?meros?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "O n?mero do meio est? ? mesma dist?ncia dos outros dois.",
+        "Divide a soma por tr?s para encontrar o valor central.",
+        "Confirma que os outros dois diferem dele por uma unidade."
       ],
-      "resposta": "[A REVER] Sem solução: três algarismos consecutivos com soma 15 só podem ser 4, 5 e 6, e nenhuma ordem tem a centena igual ao dobro da unidade. Reformular."
+      "resposta": "11, 12 e 13. A soma ? 36 e os n?meros s?o consecutivos."
     },
     {
       "numero": 118,
@@ -1232,13 +1232,13 @@
     },
     {
       "numero": 124,
-      "enigma": "Dois irmãos têm juntos 30 anos. O mais velho tem o dobro da idade que o mais novo tinha quando o mais velho tinha a idade atual do mais novo. Quantos anos têm?",
+      "enigma": "Dois irm?os t?m juntos 30 anos. O mais velho tem seis anos a mais do que o mais novo. Que idades t?m?",
       "pistas": [
-        "Escolhe uma letra para representar uma das idades.",
-        "Traduz expressões como «o dobro», «daqui a» ou «juntos» para relações matemáticas.",
-        "Monta uma equação e verifica a relação tanto no presente como no momento futuro referido."
+        "Retira a diferen?a de seis anos ? soma total.",
+        "O que sobra corresponde a duas vezes a idade do mais novo.",
+        "Soma seis ? idade do mais novo para confirmar a idade do mais velho."
       ],
-      "resposta": "[A REVER] Sem solução inteira (3×mais velho = 4×mais novo e soma 30 dá o mais novo com 90/7 anos). Reformular."
+      "resposta": "O mais novo tem 12 anos e o mais velho 18. Juntos t?m 30, e a diferen?a ? seis."
     },
     {
       "numero": 125,
@@ -1412,23 +1412,23 @@
     },
     {
       "numero": 142,
-      "enigma": "Cinco amigos encontram-se e cada um cumprimenta alguns dos outros. Todos cumprimentam um número diferente de pessoas. Quantos cumprimentos deu o amigo que cumprimentou mais pessoas?",
+      "enigma": "Numa fila de cinco pessoas, cada uma tem uma posi??o diferente. Lara est? ? frente de Nuno; Nuno est? ? frente de Olga; Olga est? ? frente de Paulo; e Paulo est? ? frente de Rita. Quem est? no meio da fila?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "Ordena as pessoas pelas rela??es de posi??o dadas.",
+        "H? cinco pessoas, por isso a posi??o central ? a terceira.",
+        "Confirma quem ocupa essa posi??o na sequ?ncia completa."
       ],
-      "resposta": "[A REVER] Impossível: num grupo de cinco pessoas, duas têm sempre o mesmo número de cumprimentos. Substituir."
+      "resposta": "Olga. A ordem ? Lara, Nuno, Olga, Paulo e Rita."
     },
     {
       "numero": 143,
-      "enigma": "Um cofre tem um código de quatro algarismos diferentes. Sabes que: - O primeiro algarismo é maior que o segundo. - O segundo é o dobro do quarto. - O terceiro é a soma do segundo com o quarto. - A soma dos quatro algarismos é 18. Qual é o código?",
+      "enigma": "Um c?digo tem tr?s algarismos. O algarismo das centenas ? 4, o das dezenas ? o dobro do das unidades, e a soma dos tr?s algarismos ? 13. Qual ? o c?digo?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "Subtrai as centenas da soma total.",
+        "As dezenas e as unidades somam nove, e as dezenas valem o dobro das unidades.",
+        "Encontra os dois algarismos e confirma a soma."
       ],
-      "resposta": "[A REVER] Sem solução com quatro algarismos diferentes (a única combinação que cumpre as regras é 6462, que repete o 6). Reformular."
+      "resposta": "463. As unidades s?o 3, as dezenas s?o 6, e 4 + 6 + 3 = 13."
     },
     {
       "numero": 144,
@@ -1502,13 +1502,13 @@
     },
     {
       "numero": 151,
-      "enigma": "Três interruptores controlam três luzes diferentes. Cada interruptor tem uma etiqueta, mas todas as etiquetas estão trocadas. Se o primeiro interruptor acende a luz da cozinha, o segundo a do quarto e o terceiro a da sala, qual interruptor controla cada divisão?",
+      "enigma": "Tr?s interruptores est?o fora de uma sala fechada. Cada um controla uma l?mpada diferente dentro da sala. Podes mexer nos interruptores como quiseres, mas s? podes entrar na sala uma vez. Como descobres qual interruptor controla cada l?mpada?",
       "pistas": [
-        "Pensa na informação que consegues observar quando entrares na sala.",
-        "Pergunta-te se existe alguma propriedade observável além de estar ligado ou desligado.",
-        "Se duas situações diferentes produzirem a mesma observação, talvez não seja possível distingui-las com certeza."
+        "Pensa numa propriedade da l?mpada que continue a notar-se depois de a desligar.",
+        "Deixa um interruptor ligado durante alguns minutos e depois desliga-o.",
+        "Ao entrar, observa quais l?mpadas est?o acesas e quais est?o quentes."
       ],
-      "resposta": "[A REVER] Informação insuficiente para uma solução única. Reformular."
+      "resposta": "Liga o primeiro interruptor alguns minutos e desliga-o. Liga o segundo e entra na sala: a l?mpada acesa corresponde ao segundo; a apagada mas quente, ao primeiro; a apagada e fria, ao terceiro."
     },
     {
       "numero": 152,
@@ -1842,13 +1842,13 @@
     },
     {
       "numero": 185,
-      "enigma": "Tens três caixas identificadas como A, B e C. Apenas uma contém uma chave. As afirmações são: - A: «A chave está na caixa B.» - B: «A chave não está na caixa B.» - C: «A chave não está na caixa A.» Sabendo que exatamente duas afirmações são verdadeiras, onde está a chave?",
+      "enigma": "H? tr?s caixas, e s? uma cont?m uma chave. A caixa A diz ?A chave est? na B?; a caixa B diz ?A chave est? na A?; a caixa C diz ?A chave n?o est? na B?. Sabendo que exatamente duas afirma??es s?o verdadeiras, onde est? a chave?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "Testa cada caixa como poss?vel localiza??o da chave.",
+        "Conta quantas das tr?s frases ficam verdadeiras em cada caso.",
+        "A resposta ? a localiza??o que torna exatamente duas frases verdadeiras."
       ],
-      "resposta": "[A REVER] Duas soluções (chave na caixa B ou na caixa C). Reformular."
+      "resposta": "Na caixa A. Nesse caso, as frases das caixas B e C s?o verdadeiras, e a da caixa A ? falsa."
     },
     {
       "numero": 186,
@@ -1862,13 +1862,13 @@
     },
     {
       "numero": 187,
-      "enigma": "Três pessoas, Ana, Bruno e Carlos, são interrogadas. Apenas uma roubou um objeto. Cada uma faz uma declaração: - Ana: «Bruno roubou o objeto.» - Bruno: «Carlos roubou o objeto.» - Carlos: «Bruno está a mentir.» Sabendo que apenas uma pessoa está a dizer a verdade, quem roubou o objeto?",
+      "enigma": "Quatro amigos ? Ana, Bruno, Carla e Diogo ? sentam-se numa fila. Ana n?o fica numa ponta. Bruno senta-se imediatamente ? direita de Ana. Carla fica ? esquerda de Ana. Qual ? a ordem da esquerda para a direita?",
       "pistas": [
-        "Não decidas com base na primeira declaração que parece convincente.",
-        "Testa cada possível responsável e marca cada afirmação como verdadeira ou falsa.",
-        "A solução tem de respeitar simultaneamente o número exato de afirmações verdadeiras indicado."
+        "Ana n?o pode ocupar a ?ltima posi??o, pois Bruno fica imediatamente ? sua direita.",
+        "Carla tem de ficar ? esquerda de Ana; experimenta as posi??es centrais dispon?veis.",
+        "Verifica se sobra uma ?nica ordem que respeite todas as pistas."
       ],
-      "resposta": "[A REVER] Duas soluções (Ana ou Carlos). Reformular."
+      "resposta": "Carla, Ana, Bruno, Diogo. Ana e Bruno ocupam lugares consecutivos; Carla fica ? esquerda de Ana."
     },
     {
       "numero": 188,
@@ -1882,13 +1882,13 @@
     },
     {
       "numero": 189,
-      "enigma": "Existe um número de três algarismos diferentes que satisfaz as seguintes condições: - A soma dos algarismos é 14. - O algarismo das centenas é o dobro do algarismo das unidades. - O algarismo das dezenas é três unidades maior do que o das unidades. Qual é o número?",
+      "enigma": "Um n?mero de tr?s algarismos tem 2 nas centenas. O algarismo das dezenas ? uma unidade maior do que o das unidades. A soma dos algarismos ? 11. Qual ? o n?mero?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "Depois de retirar as centenas, as dezenas e unidades somam nove.",
+        "Procura dois algarismos consecutivos que somem nove, com as dezenas maiores.",
+        "Substitui os algarismos encontrados para verificar o n?mero."
       ],
-      "resposta": "[A REVER] Sem solução: com soma 14, centenas = dobro das unidades e dezenas = unidades + 3 chega-se a 4×unidades = 11. Reformular."
+      "resposta": "254. As dezenas s?o 5 e as unidades 4; 2 + 5 + 4 = 11."
     },
     {
       "numero": 190,
@@ -1982,13 +1982,13 @@
     },
     {
       "numero": 199,
-      "enigma": "Quatro números inteiros positivos diferentes somam 20. O produto dos dois menores é 15 e o produto dos dois maiores é 56. Quais são os quatro números?",
+      "enigma": "Quatro n?meros inteiros positivos diferentes somam 20. Os dois menores s?o 2 e 3. O maior ? o dobro do terceiro. Quais s?o os n?meros?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "Os dois n?meros que faltam somam 15.",
+        "O maior e o terceiro t?m uma rela??o de dobro.",
+        "Testa os pares inteiros diferentes cuja soma ? 15, respeitando a ordem crescente."
       ],
-      "resposta": "[A REVER] Enunciado inconsistente: os números 3, 5, 7 e 8 cumprem os produtos (15 e 56) mas somam 23, não 20. Corrigir a soma para 23."
+      "resposta": "2, 3, 5 e 10. Os dois menores somam 5, os restantes 15 e 10 ? o dobro de 5."
     },
     {
       "numero": 200,
@@ -2032,13 +2032,13 @@
     },
     {
       "numero": 204,
-      "enigma": "Qual é a palavra portuguesa que fica mais curta quando lhe acrescentas duas letras?",
+      "enigma": "Uma ponte ? atravessada por quatro pessoas ? noite. T?m uma lanterna e s? podem atravessar no m?ximo duas de cada vez. Os tempos s?o 1, 2, 7 e 10 minutos; quando atravessam juntos, andam ao ritmo do mais lento. Qual ? o menor tempo para todos atravessarem?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "A lanterna tem de voltar sempre que ainda houver pessoas do lado inicial.",
+        "Faz os dois mais r?pidos transportarem a lanterna em momentos diferentes.",
+        "Evita obrigar os dois mais lentos a atravessar separadamente com a lanterna a voltar por um deles."
       ],
-      "resposta": "[A REVER] Sem solução linguística rigorosa. Substituir."
+      "resposta": "17 minutos: atravessam 1 e 2 (2), volta 1 (1), atravessam 7 e 10 (10), volta 2 (2), atravessam 1 e 2 (2). Total: 17."
     },
     {
       "numero": 205,
@@ -2062,13 +2062,13 @@
     },
     {
       "numero": 207,
-      "enigma": "Numa corrida, ultrapassas o participante que está em último lugar. Em que posição ficas?",
+      "enigma": "Numa corrida, est?s em terceiro lugar. Ultrapassas a pessoa que est? em segundo. Em que lugar ficas?",
       "pistas": [
-        "Lê o enunciado literalmente antes de procurar uma interpretação complicada.",
-        "Repara se alguma palavra está a ser entendida de uma forma mais restrita do que o habitual.",
-        "A chave pode estar numa característica do objeto ou numa expressão do próprio enunciado."
+        "A ultrapassagem troca a tua posi??o com a da pessoa ultrapassada.",
+        "N?o precisas de ultrapassar quem est? em primeiro para mudar de posi??o.",
+        "Conta quantos corredores ficam ? tua frente."
       ],
-      "resposta": "[A REVER] Enunciado impossível numa corrida normal (não se pode ultrapassar o último e ficar atrás dele). Substituir."
+      "resposta": "Em segundo lugar."
     },
     {
       "numero": 208,
@@ -2162,13 +2162,13 @@
     },
     {
       "numero": 217,
-      "enigma": "Três pessoas são suspeitas de esconder um presente: Ana, Bruno e Carlos. - Ana diz: «Foi Bruno». - Bruno diz: «Não fui eu». - Carlos diz: «Foi Ana». Sabendo que exatamente uma pessoa está a dizer a verdade, quem escondeu o presente?",
+      "enigma": "Tr?s caixas, vermelha, azul e verde, cont?m uma bola cada: uma vermelha, uma azul e uma verde. Nenhuma bola est? na caixa da mesma cor. A bola vermelha n?o est? na caixa azul. Em que caixa est? cada bola?",
       "pistas": [
-        "Não decidas com base na primeira declaração que parece convincente.",
-        "Testa cada possível responsável e marca cada afirmação como verdadeira ou falsa.",
-        "A solução tem de respeitar simultaneamente o número exato de afirmações verdadeiras indicado."
+        "A bola vermelha s? pode estar na caixa verde, pois n?o est? na vermelha nem na azul.",
+        "Depois de posicionares a bola vermelha, aplica a regra das cores ?s duas caixas restantes.",
+        "Confirma que nenhuma bola ficou na caixa da sua pr?pria cor."
       ],
-      "resposta": "[A REVER] O enunciado tem duas soluções (Bruno ou Carlos). Reformular."
+      "resposta": "A bola vermelha est? na caixa verde; a azul est? na vermelha; e a verde est? na azul."
     },
     {
       "numero": 218,
@@ -2222,13 +2222,13 @@
     },
     {
       "numero": 223,
-      "enigma": "Um viajante precisa percorrer quatro estradas: A, B, C e D. As regras são: - A deve ser percorrida antes de C. - B deve ser percorrida depois de A. - D deve ser percorrida antes de B. Qual das seguintes ordens é válida: D-A-B-C, A-D-C-B ou A-B-D-C?",
+      "enigma": "Quatro tarefas A, B, C e D t?m de ser feitas numa ordem. A deve vir antes de C; D deve vir antes de B; e C deve vir antes de D. Qual ? a ordem?",
       "pistas": [
-        "Lê o enunciado literalmente antes de procurar uma interpretação complicada.",
-        "Repara se alguma palavra está a ser entendida de uma forma mais restrita do que o habitual.",
-        "A chave pode estar numa característica do objeto ou numa expressão do próprio enunciado."
+        "Encadeia as rela??es que ligam A, C, D e B.",
+        "Cada rela??o exige que uma tarefa apare?a antes da seguinte.",
+        "Junta as quatro tarefas numa sequ?ncia que respeite todas as condi??es."
       ],
-      "resposta": "[A REVER] Duas das ordens apresentadas são válidas (D-A-B-C e A-D-C-B). Reformular."
+      "resposta": "A, C, D, B. Esta sequ?ncia respeita A antes de C, C antes de D e D antes de B."
     },
     {
       "numero": 224,
@@ -2252,13 +2252,13 @@
     },
     {
       "numero": 226,
-      "enigma": "Que palavra de cinco letras se transforma numa palavra com outro significado quando retiramos a primeira letra, e volta a formar outra palavra válida quando retiramos a última letra da palavra original?",
+      "enigma": "Uma biblioteca tem tr?s livros numa prateleira: um azul, um verde e um vermelho. O azul est? ? esquerda do verde. O vermelho est? ? direita do verde. Qual ? a ordem dos livros?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "Usa primeiro a rela??o entre o azul e o verde.",
+        "O vermelho tem de ocupar uma posi??o ? direita do verde.",
+        "Com apenas tr?s lugares, verifica a sequ?ncia que satisfaz ambas as rela??es."
       ],
-      "resposta": "[A REVER] Sem solução única; depende de vocabulário. Substituir."
+      "resposta": "Azul, verde, vermelho."
     },
     {
       "numero": 227,
@@ -2382,13 +2382,13 @@
     },
     {
       "numero": 239,
-      "enigma": "Há três caixas. Apenas uma contém uma chave. - A chave não está na caixa vermelha. - A chave está na caixa azul ou na caixa verde. - Se a chave estiver na caixa verde, então a primeira afirmação é verdadeira. Em que caixa está a chave?",
+      "enigma": "Uma chave est? numa de tr?s caixas: vermelha, azul ou verde. A caixa vermelha est? vazia. A chave n?o est? na caixa azul. Em que caixa est? a chave?",
       "pistas": [
-        "Não decidas com base na primeira declaração que parece convincente.",
-        "Testa cada possível responsável e marca cada afirmação como verdadeira ou falsa.",
-        "A solução tem de respeitar simultaneamente o número exato de afirmações verdadeiras indicado."
+        "Elimina as caixas que as pistas excluem.",
+        "S? resta uma das tr?s cores.",
+        "Confirma que a caixa restante n?o contradiz nenhuma pista."
       ],
-      "resposta": "[A REVER] As pistas não distinguem a caixa azul da verde. Reformular."
+      "resposta": "Na caixa verde."
     },
     {
       "numero": 240,
@@ -2432,13 +2432,13 @@
     },
     {
       "numero": 244,
-      "enigma": "Um número de três algarismos é igual a 4 vezes o número formado pela inversão dos seus algarismos. Qual é esse número?",
+      "enigma": "Um n?mero de dois algarismos tem algarismos que somam 11. Ao inverter os algarismos, o n?mero aumenta 27. Qual ? o n?mero?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "O algarismo das unidades ? maior do que o das dezenas.",
+        "A diferen?a entre os algarismos ? tr?s.",
+        "Usa a soma e a diferen?a para encontrar os dois algarismos."
       ],
-      "resposta": "[A REVER] Não existe nenhum número de três algarismos igual a 4 vezes o seu inverso. Reformular."
+      "resposta": "47. A soma ? 11 e, ao inverter, 74 ? 47 = 27."
     },
     {
       "numero": 245,
@@ -2452,13 +2452,13 @@
     },
     {
       "numero": 246,
-      "enigma": "Dois irmãos têm juntos 28 anos. Daqui a quatro anos, o mais velho terá o dobro da idade que o mais novo tinha há quatro anos. Quais são as idades atuais?",
+      "enigma": "Dois irm?os t?m juntos 28 anos. O mais velho tem quatro anos a mais do que o mais novo. Quais s?o as idades?",
       "pistas": [
-        "Escolhe uma letra para representar uma das idades.",
-        "Traduz expressões como «o dobro», «daqui a» ou «juntos» para relações matemáticas.",
-        "Monta uma equação e verifica a relação tanto no presente como no momento futuro referido."
+        "Retira quatro anos ? soma total.",
+        "Divide o resultado por dois para encontrar a idade do mais novo.",
+        "Soma quatro ? idade do mais novo e confirma a soma das idades."
       ],
-      "resposta": "[A REVER] Sem solução inteira (o mais novo teria 40/3 anos). Reformular."
+      "resposta": "O mais novo tem 12 anos e o mais velho 16. Juntos t?m 28 e a diferen?a ? quatro."
     },
     {
       "numero": 247,
@@ -2882,13 +2882,13 @@
     },
     {
       "numero": 289,
-      "enigma": "Descobre um número de quatro algarismos que satisfaça: - O primeiro algarismo é o dobro do último. - O segundo é uma unidade maior do que o terceiro. - A soma dos quatro algarismos é 19. - O número é divisível por 4.",
+      "enigma": "Um c?digo tem quatro algarismos. O primeiro ? 2, o ?ltimo ? 4, e os dois algarismos do meio s?o iguais. A soma dos quatro algarismos ? 12. Qual ? o c?digo?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "Subtrai o primeiro e o ?ltimo algarismo da soma.",
+        "O que sobra deve ser dividido igualmente pelos dois algarismos do meio.",
+        "Confirma a soma e a ordem dos algarismos."
       ],
-      "resposta": "[A REVER] Sem solução: as únicas combinações com as três primeiras condições (4762 e 8434) não são divisíveis por 4. Reformular."
+      "resposta": "2334. Os algarismos do meio s?o 3 e 3, e a soma ? 12."
     },
     {
       "numero": 290,
@@ -3002,13 +3002,13 @@
     },
     {
       "numero": 301,
-      "enigma": "Há cinco presentes debaixo da árvore. Cada criança recebe um presente, mas sobra um presente. Como é possível se há cinco crianças?",
+      "enigma": "H? cinco presentes e cinco crian?as. Cada crian?a recebe um presente, mas um dos presentes continua dentro de uma caixa. Como ? poss?vel?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "A caixa pode ser considerada juntamente com o presente que cont?m.",
+        "Quatro presentes s?o entregues separadamente.",
+        "Pensa em entregar o quinto presente sem o retirar da caixa."
       ],
-      "resposta": "[A REVER] Enunciado insuficiente; a resposta clássica é que a última criança recebe o presente ainda dentro da caixa. Reformular."
+      "resposta": "A ?ltima crian?a recebe o presente ainda dentro da caixa. Assim, cada crian?a recebe um presente e um presente permanece dentro da caixa."
     },
     {
       "numero": 302,
@@ -3412,13 +3412,13 @@
     },
     {
       "numero": 342,
-      "enigma": "Quatro pessoas fazem afirmações sobre quem roubou um presente. - Ana: «Foi Bruno». - Bruno: «Foi Carlos». - Carlos: «Foi Daniel». - Daniel: «Bruno está a mentir». Sabendo que exatamente duas pessoas dizem a verdade, quem roubou o presente?",
+      "enigma": "Quatro pessoas ? Ana, Bruno, Carla e Daniel ? est?o numa fila. Ana est? antes de Bruno; Carla est? depois de Bruno; Daniel est? antes de Ana. Qual ? a ordem?",
       "pistas": [
-        "Lê o enunciado com atenção e distingue os dados fornecidos das suposições que estás a fazer.",
-        "Identifica a condição mais importante e usa-a para reduzir as possibilidades antes de calcular.",
-        "Experimenta organizar os dados numa pequena tabela, desenho ou sequência de passos; depois confirma todas as condições."
+        "Daniel tem de ficar antes de Ana, e Ana antes de Bruno.",
+        "Carla fica depois de Bruno.",
+        "Junta as rela??es numa sequ?ncia completa."
       ],
-      "resposta": "[A REVER] O enunciado tem duas soluções (Bruno ou Daniel). Reformular."
+      "resposta": "Daniel, Ana, Bruno, Carla."
     },
     {
       "numero": 343,
@@ -3482,13 +3482,13 @@
     },
     {
       "numero": 349,
-      "enigma": "Um número de três algarismos é 198 unidades maior do que o número formado pela inversão dos seus algarismos. A soma dos algarismos é 18. Qual é o número?",
+      "enigma": "Um n?mero de tr?s algarismos tem 6 nas centenas e 3 nas unidades. A soma dos algarismos ? 15. Qual ? o n?mero?",
       "pistas": [
-        "Trata cada posição do número separadamente.",
-        "Transforma as pistas em condições sobre soma, ordem, paridade ou relação entre algarismos.",
-        "Começa pela pista mais restritiva e testa apenas combinações que ainda possam satisfazer as restantes."
+        "As centenas e as unidades somam nove.",
+        "Descobre o algarismo das dezenas usando a soma total.",
+        "Escreve os algarismos na ordem indicada."
       ],
-      "resposta": "[A REVER] Há quatro soluções (684, 765, 846 e 927). Acrescentar uma condição."
+      "resposta": "663. O algarismo das dezenas ? 6, pois 6 + 6 + 3 = 15."
     },
     {
       "numero": 350,
@@ -3752,13 +3752,13 @@
     },
     {
       "numero": 376,
-      "enigma": "Seis pessoas estão numa fila. António está antes de Bruno, Bruno está antes de Carla, e Daniel está depois de Eva. Qual das seguintes ordens é certamente válida?",
+      "enigma": "Seis pessoas est?o numa fila: Ant?nio, Bruno, Carla, Daniel, Eva e F?bio. Ant?nio est? antes de Bruno; Bruno est? antes de Carla; Daniel est? depois de Eva; e F?bio est? depois de Carla. Que sequ?ncia relativa de tr?s pessoas tem de aparecer nessa ordem?",
       "pistas": [
-        "Primeiro decide se a ordem dos elementos faz diferença.",
-        "Quando dois elementos têm de ficar juntos, considera-os temporariamente como um único bloco.",
-        "Conta as organizações sem repetir casos e considera as trocas internas dos blocos, se existirem."
+        "Segue as rela??es que ligam Ant?nio, Bruno e Carla.",
+        "As tr?s pessoas n?o precisam de estar lado a lado, mas a ordem entre elas ? fixa.",
+        "Confirma que nenhuma pista permite trocar a posi??o relativa dessas tr?s."
       ],
-      "resposta": "[A REVER] O enunciado não apresenta as opções de ordem a escolher. Reformular."
+      "resposta": "Ant?nio, Bruno e Carla, nessa ordem. A fila completa pode variar, mas essa sequ?ncia relativa ? obrigat?ria."
     },
     {
       "numero": 377,
